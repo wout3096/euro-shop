@@ -1,0 +1,305 @@
+```html
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Euro Shop Mechelen</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #222;
+}
+
+header {
+    background: #d71920;
+    color: white;
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background: linear-gradient(120deg, #d71920, #970d12);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: white;
+    color: #d71920;
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+section {
+    padding: 60px 8%;
+}
+
+h2 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 35px 20px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #00000012;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card .icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    color: #d71920;
+    margin-bottom: 10px;
+}
+
+.promo {
+    background: #d71920;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.promo h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.store {
+    background: white;
+    border-radius: 10px;
+    padding: 35px;
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+    box-shadow: 0 3px 12px #00000012;
+}
+
+.store a {
+    color: #d71920;
+}
+
+footer {
+    background: #222;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 8px;
+        display: inline-block;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">EURO SHOP</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#categories">Assortiment</a>
+        <a href="#promoties">Promoties</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Welkom bij Euro Shop Mechelen!</h1>
+
+    <p>Je kunt het zo gek niet bedenken, wij hebben het!</p>
+
+    <a href="#categories" class="button">
+        Ontdek ons assortiment
+    </a>
+</div>
+
+<section id="categories">
+
+    <h2>Ontdek ons assortiment</h2>
+
+    <div class="categories">
+
+        <div class="card">
+            <div class="icon">🏠</div>
+            <h3>Wonen</h3>
+            <p>Alles voor jouw huis en interieur.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🍳</div>
+            <h3>Keuken</h3>
+            <p>Handige producten voor elke keuken.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🧸</div>
+            <h3>Speelgoed</h3>
+            <p>Leuke artikelen voor jong en oud.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🧹</div>
+            <h3>Huishouden</h3>
+            <p>Alles voor een proper en georganiseerd huis.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🌳</div>
+            <h3>Tuin</h3>
+            <p>Ontdek ons aanbod voor buiten.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🎁</div>
+            <h3>Decoratie</h3>
+            <p>Leuke decoratie en cadeauartikelen.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="promo" id="promoties">
+
+    <h2>Ontdek Euro Shop!</h2>
+
+    <p>
+        Kom langs en ontdek ons uitgebreide assortiment.
+        Er valt altijd iets nieuws te ontdekken!
+    </p>
+
+    <br>
+
+    <a href="https://www.euroshop.be/"
+       class="button">
+       Officiële website
+    </a>
+
+</div>
+
+<section id="contact">
+
+    <h2>Euro Shop Mechelen</h2>
+
+    <div class="store">
+
+        <h3>📍 Adres</h3>
+        <p>Oscar Van Kesbeeckstraat 20</p>
+        <p>2800 Mechelen, België</p>
+
+        <h3>📞 Telefoon</h3>
+        <p>015 65 10 30</p>
+
+        <h3>✉️ E-mail</h3>
+        <p>customerservice.mechelen@euroshop.be</p>
+
+        <h3>🕒 Openingsuren</h3>
+
+        <p>Maandag: 09:00 - 18:30</p>
+        <p>Dinsdag: Gesloten</p>
+        <p>Woensdag: 09:00 - 18:30</p>
+        <p>Donderdag: 09:00 - 18:30</p>
+        <p>Vrijdag: 09:00 - 18:30</p>
+        <p>Zaterdag: 09:00 - 18:00</p>
+        <p>Zondag: 09:00 - 18:00</p>
+
+        <br>
+
+        <a href="https://www.google.com/maps/search/?api=1&query=Euro+Shop+Mechelen"
+           target="_blank">
+           Bekijk onze locatie op Google Maps
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+
+    <h2>EURO SHOP MECHELEN</h2>
+
+    <p>Je kunt het zo gek niet bedenken, wij hebben het!</p>
+
+    <p>© 2026 Euro Shop Mechelen</p>
+
+    <p>Onofficiële demonstratiewebsite.</p>
+
+</footer>
+
+</body>
+</html>
+```
