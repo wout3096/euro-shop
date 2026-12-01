@@ -1,4 +1,4 @@
-```html
+html
 <!DOCTYPE html>
 <html lang="nl">
 <head>
@@ -569,4 +569,3 @@ footer a:hover {
 
 </body>
 </html>
-```
